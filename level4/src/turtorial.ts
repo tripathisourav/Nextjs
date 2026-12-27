@@ -104,14 +104,14 @@ let emp:Employee1={
     name:"John",
     age:30,
     isMarried:true,
-    salary:50000
+    salary:50000 //necessary because Employee1 is intersection type of Employee and {salary:number}
 }
 
 let emp1:Employee2={    
     name:"John",
     age:30,
     isMarried:true,
-    salary:50000
+    salary:50000 // optional because Employee2 is union type of Employee and {salary:number}
 }
 
 let emp2:Employee2={    

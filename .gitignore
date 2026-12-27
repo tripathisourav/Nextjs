@@ -1,0 +1,7 @@
+# Dependencies & build outputs for all subfolders
+**/node_modules/
+**/.next/
+**/out/
+
+# Optional: ignore the PDF file if you don't want to push it
+*.pdf
